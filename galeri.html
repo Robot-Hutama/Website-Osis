@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Galeri — OSIS SMAN 1 Nusantara</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="brand">
+        <img src="assets/logo/logo-osis.svg" alt="Logo OSIS">
+        <div class="brand-text">
+          <span class="brand-title">OSIS</span>
+          <span class="brand-sub">SMAN 1 Nusantara</span>
+        </div>
+      </a>
+      <nav class="nav-menu" id="navMenu">
+        <a href="index.html" class="nav-link">Beranda</a>
+        <a href="profil.html" class="nav-link">Profil</a>
+        <a href="struktur.html" class="nav-link">Struktur</a>
+        <a href="agenda.html" class="nav-link">Agenda</a>
+        <a href="galeri.html" class="nav-link active">Galeri</a>
+        <a href="aspirasi.html" class="nav-link">Aspirasi</a>
+      </nav>
+      <button class="nav-toggle" id="navToggle" aria-label="Buka menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="hero-shape hero-shape-1"></div>
+      <div class="container">
+        <div class="breadcrumb">
+          <a href="index.html">Beranda</a>
+          <span>/</span>
+          <span>Galeri</span>
+        </div>
+        <h1>Galeri Kegiatan</h1>
+        <p>Dokumentasi momen kebersamaan dari berbagai kegiatan OSIS SMAN 1 Nusantara.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="galeri-filters reveal">
+          <button class="filter-btn active" data-filter="semua">Semua</button>
+          <button class="filter-btn" data-filter="upacara">Upacara</button>
+          <button class="filter-btn" data-filter="olahraga">Olahraga</button>
+          <button class="filter-btn" data-filter="seni">Seni</button>
+          <button class="filter-btn" data-filter="sosial">Sosial</button>
+        </div>
+
+        <div class="gallery-grid">
+          <div class="gallery-item reveal" data-category="upacara" data-caption="Upacara Hari Pahlawan">
+            <div class="gallery-thumb ph ph-1"><span class="ph-label">Upacara</span></div>
+            <div class="gallery-info">
+              <h3>Upacara Hari Pahlawan</h3>
+              <p>November 2026</p>
+            </div>
+          </div>
+          <div class="gallery-item reveal" data-category="olahraga" data-caption="Final Futsal Antar Kelas">
+            <div class="gallery-thumb ph ph-2"><span class="ph-label">Olahraga</span></div>
+            <div class="gallery-info">
+              <h3>Final Futsal Antar Kelas</h3>
+              <p>Oktober 2026</p>
+            </div>
+          </div>
+          <div class="gallery-item reveal" data-category="seni" data-caption="Pentas Seni Akhir Semester">
+            <div class="gallery-thumb ph ph-3"><span class="ph-label">Seni</span></div>
+            <div class="gallery-info">
+              <h3>Pentas Seni Akhir Semester</h3>
+              <p>Juni 2026</p>
+            </div>
+          </div>
+          <div class="gallery-item reveal" data-category="sosial" data-caption="Bakti Sosial ke Panti Asuhan">
+            <div class="gallery-thumb ph ph-4"><span class="ph-label">Sosial</span></div>
+            <div class="gallery-info">
+              <h3>Bakti Sosial ke Panti Asuhan</h3>
+              <p>Mei 2026</p>
+            </div>
+          </div>
+          <div class="gallery-item reveal" data-category="upacara" data-caption="Upacara Bendera Senin Pagi">
+            <div class="gallery-thumb ph ph-5"><span class="ph-label">Upacara</span></div>
+            <div class="gallery-info">
+              <h3>Upacara Bendera Senin Pagi</h3>
+              <p>September 2026</p>
+            </div>
+          </div>
+          <div class="gallery-item reveal" data-category="olahraga" data-caption="Senam Bersama Hari Sabtu">
+            <div class="gallery-thumb ph ph-6"><span class="ph-label">Olahraga</span></div>
+            <div class="gallery-info">
+              <h3>Senam Bersama Hari Sabtu</h3>
+              <p>Agustus 2026</p>
+            </div>
+          </div>
+          <div class="gallery-item reveal" data-category="seni" data-caption="Lomba Band Pelajar">
+            <div class="gallery-thumb ph ph-7"><span class="ph-label">Seni</span></div>
+            <div class="gallery-info">
+              <h3>Lomba Band Pelajar</h3>
+              <p>Juli 2026</p>
+            </div>
+          </div>
+          <div class="gallery-item reveal" data-category="sosial" data-caption="Donor Darah Siswa dan Guru">
+            <div class="gallery-thumb ph ph-8"><span class="ph-label">Sosial</span></div>
+            <div class="gallery-info">
+              <h3>Donor Darah Siswa &amp; Guru</h3>
+              <p>April 2026</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-band">
+      <div class="container cta-inner reveal">
+        <div>
+          <h2>Punya Foto Kegiatan Keren?</h2>
+          <p>Kirimkan dokumentasimu ke seksi humas OSIS untuk masuk ke galeri sekolah.</p>
+        </div>
+        <a href="aspirasi.html" class="btn btn-blue">Hubungi Kami</a>
+      </div>
+    </section>
+  </main>
+
+  <div class="lightbox" id="lightbox">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Tutup">&times;</button>
+    <div class="lightbox-content">
+      <div class="lightbox-img ph ph-1" id="lightboxImg"><span class="ph-label">Foto Kegiatan</span></div>
+      <p class="lightbox-caption" id="lightboxCaption"></p>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="brand">
+          <img src="assets/logo/logo-sekolah.svg" alt="Logo Sekolah">
+          <div class="brand-text">
+            <span class="brand-title">OSIS</span>
+            <span class="brand-sub">SMAN 1 Nusantara</span>
+          </div>
+        </a>
+        <p>Wadah aspirasi dan kreativitas siswa untuk membangun sekolah yang aktif, disiplin, dan berprestasi.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Menu</h4>
+        <a href="index.html">Beranda</a>
+        <a href="profil.html">Profil</a>
+        <a href="struktur.html">Struktur</a>
+        <a href="agenda.html">Agenda</a>
+        <a href="galeri.html">Galeri</a>
+        <a href="aspirasi.html">Aspirasi</a>
+      </div>
+      <div class="footer-col">
+        <h4>Kontak</h4>
+        <p>Jl. Pendidikan No. 1, Nusantara</p>
+        <p>osis@sman1nusantara.sch.id</p>
+        <p>(021) 123-4567</p>
+      </div>
+      <div class="footer-col">
+        <h4>Ikuti Kami</h4>
+        <p>Instagram: @osis.sman1nusantara</p>
+        <p>YouTube: OSIS SMAN 1 Nusantara</p>
+        <p>TikTok: @osis.sman1nusantara</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 OSIS SMAN 1 Nusantara. Seluruh hak cipta dilindungi.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

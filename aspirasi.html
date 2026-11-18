@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kotak Aspirasi — OSIS SMAN 1 Nusantara</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="brand">
+        <img src="assets/logo/logo-osis.svg" alt="Logo OSIS">
+        <div class="brand-text">
+          <span class="brand-title">OSIS</span>
+          <span class="brand-sub">SMAN 1 Nusantara</span>
+        </div>
+      </a>
+      <nav class="nav-menu" id="navMenu">
+        <a href="index.html" class="nav-link">Beranda</a>
+        <a href="profil.html" class="nav-link">Profil</a>
+        <a href="struktur.html" class="nav-link">Struktur</a>
+        <a href="agenda.html" class="nav-link">Agenda</a>
+        <a href="galeri.html" class="nav-link">Galeri</a>
+        <a href="aspirasi.html" class="nav-link active">Aspirasi</a>
+      </nav>
+      <button class="nav-toggle" id="navToggle" aria-label="Buka menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="hero-shape hero-shape-1"></div>
+      <div class="container">
+        <div class="breadcrumb">
+          <a href="index.html">Beranda</a>
+          <span>/</span>
+          <span>Aspirasi</span>
+        </div>
+        <h1>Kotak Aspirasi Anonim</h1>
+        <p>Sampaikan saran, kritik, atau ide tanpa perlu menyebutkan nama. Suaramu aman bersama kami.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container aspirasi-grid">
+        <div class="form-card reveal">
+          <div class="form-status" id="formStatus"></div>
+          <form id="aspirasiForm">
+            <div class="form-group">
+              <label for="kategori">Kategori Aspirasi</label>
+              <select id="kategori" name="kategori">
+                <option value="Akademik">Akademik</option>
+                <option value="Fasilitas & Sarana">Fasilitas &amp; Sarana</option>
+                <option value="Kegiatan Sekolah">Kegiatan Sekolah</option>
+                <option value="Kedisiplinan">Kedisiplinan</option>
+                <option value="Lainnya">Lainnya</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="pesan">Tuliskan Aspirasimu</label>
+              <textarea id="pesan" name="pesan" placeholder="Contoh: Sebaiknya disediakan tempat pengisian air minum di dekat lapangan..." required></textarea>
+              <p class="form-note">Tidak perlu menulis nama atau identitas. Aspirasimu dikirim langsung ke admin OSIS.</p>
+            </div>
+            <button type="submit" class="btn btn-yellow">Kirim Aspirasi</button>
+          </form>
+        </div>
+
+        <div class="info-stack">
+          <div class="info-card reveal">
+            <div class="tujuan-icon">&#128274;</div>
+            <h3>100% Anonim</h3>
+            <p>Tidak ada nama, kelas, atau identitas yang dikirim. Kamu bebas menyampaikan pendapat.</p>
+          </div>
+          <div class="info-card reveal">
+            <div class="tujuan-icon">&#128172;</div>
+            <h3>Langsung ke Admin</h3>
+            <p>Aspirasi dikirim langsung ke Telegram admin OSIS dan dibalas melalui pengumuman sekolah.</p>
+          </div>
+          <div class="info-card reveal">
+            <div class="tujuan-icon">&#9989;</div>
+            <h3>Ditindaklanjuti</h3>
+            <p>Setiap aspirasi akan dibahas dalam rapat rutin pengurus dan ditindaklanjuti secepatnya.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="background: #eef3fb;">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-kicker">Alur</span>
+          <h2 class="section-title">Bagaimana Aspirasimu Diproses?</h2>
+        </div>
+        <div class="tujuan-grid">
+          <div class="tujuan-card reveal">
+            <div class="tujuan-icon">1&#65039;&#8203;&#8203;</div>
+            <h3>Tulis</h3>
+            <p>Isi form di atas dengan aspirasi atau idemu tanpa identitas.</p>
+          </div>
+          <div class="tujuan-card reveal">
+            <div class="tujuan-icon">2&#65039;&#8203;&#8203;</div>
+            <h3>Diterima</h3>
+            <p>Admin OSIS menerima aspirasimu melalui pesan Telegram.</p>
+          </div>
+          <div class="tujuan-card reveal">
+            <div class="tujuan-icon">3&#65039;&#8203;&#8203;</div>
+            <h3>Dibahas</h3>
+            <p>Aspirasi dibahas dalam rapat rutin pengurus OSIS.</p>
+          </div>
+          <div class="tujuan-card reveal">
+            <div class="tujuan-icon">4&#65039;&#8203;&#8203;</div>
+            <h3>Ditindaklanjuti</h3>
+            <p>Hasil tindak lanjut diumumkan lewat mading dan website.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="index.html" class="brand">
+          <img src="assets/logo/logo-sekolah.svg" alt="Logo Sekolah">
+          <div class="brand-text">
+            <span class="brand-title">OSIS</span>
+            <span class="brand-sub">SMAN 1 Nusantara</span>
+          </div>
+        </a>
+        <p>Wadah aspirasi dan kreativitas siswa untuk membangun sekolah yang aktif, disiplin, dan berprestasi.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Menu</h4>
+        <a href="index.html">Beranda</a>
+        <a href="profil.html">Profil</a>
+        <a href="struktur.html">Struktur</a>
+        <a href="agenda.html">Agenda</a>
+        <a href="galeri.html">Galeri</a>
+        <a href="aspirasi.html">Aspirasi</a>
+      </div>
+      <div class="footer-col">
+        <h4>Kontak</h4>
+        <p>Jl. Pendidikan No. 1, Nusantara</p>
+        <p>osis@sman1nusantara.sch.id</p>
+        <p>(021) 123-4567</p>
+      </div>
+      <div class="footer-col">
+        <h4>Ikuti Kami</h4>
+        <p>Instagram: @osis.sman1nusantara</p>
+        <p>YouTube: OSIS SMAN 1 Nusantara</p>
+        <p>TikTok: @osis.sman1nusantara</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 OSIS SMAN 1 Nusantara. Seluruh hak cipta dilindungi.</p>
+    </div>
+  </footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
