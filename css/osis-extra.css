@@ -1,0 +1,256 @@
+/* ============================================================
+   osis-extra.css — lapisan desain tambahan (Approach B, T4)
+   Dimuat SETELAH style.css; hanya menambah/meng-override terukur.
+   Aturan anti-AI-slop: tanpa ungu/biru-ungu gradient baru, tanpa
+   ikon emoji, tanpa glassmorphism, tanpa kartu seragam berlebihan.
+   Warna diambil dari logo: #1a4491 (navy) + #ffd21f (kuning).
+   ============================================================ */
+
+:root {
+  /* Token — sumber warna: assets/logo/logo-osis.svg */
+  --osis-navy: #0e2a5c;
+  --osis-blue-deep: #1a4491;
+  --osis-blue: #2456c4;
+  --osis-yellow: #ffd21f;
+  --osis-yellow-dark: #e6a700;
+  --osis-ink-muted: #5a6b87;
+  --osis-paper: #f9fbff;
+  /* Skala jarak (kelipatan 4) */
+  --osis-s1: 8px;
+  --osis-s2: 16px;
+  --osis-s3: 24px;
+  --osis-s4: 32px;
+  --osis-s5: 48px;
+  --osis-radius: 18px;
+}
+
+/* --- Nav: 8 link tetap muat di desktop (T5) --- */
+@media (min-width: 761px) {
+  .nav-menu {
+    gap: 2px;
+  }
+  .nav-link {
+    padding: 8px 12px;
+    font-size: 14px;
+  }
+}
+
+/* --- Halaman baru: jarak anchor di bawah navbar tetap (74px) --- */
+html {
+  scroll-behavior: smooth;
+}
+
+[id^="bidang-"] {
+  scroll-margin-top: 96px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+/* --- Kartu program kerja (inti-osis.html) --- */
+.proker-list {
+  display: grid;
+  gap: var(--osis-s2);
+  max-width: 820px;
+  margin: 0 auto;
+  text-align: left;
+}
+
+.proker-item {
+  display: grid;
+  grid-template-columns: 44px 1fr;
+  gap: var(--osis-s2);
+  align-items: start;
+  background: #ffffff;
+  border: 1px solid #e6ecf8;
+  border-left: 4px solid var(--osis-yellow);
+  border-radius: 14px;
+  padding: var(--osis-s2) var(--osis-s3);
+}
+
+.proker-num {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background: var(--osis-navy);
+  color: var(--osis-yellow);
+  font-weight: 700;
+  font-size: 16px;
+}
+
+.proker-item h3 {
+  font-size: 16px;
+  color: var(--osis-navy);
+  margin-bottom: 4px;
+}
+
+.proker-item p {
+  color: var(--osis-ink-muted);
+  font-size: 14px;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* --- Baris anchor cepat (bidang.html) --- */
+.bidang-jump {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--osis-s1);
+  margin-bottom: var(--osis-s5);
+}
+
+.bidang-jump a {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--osis-blue-deep);
+  background: #ffffff;
+  border: 1px solid #c9d6ee;
+  border-radius: 999px;
+  padding: 8px 16px;
+  transition: background 0.2s ease, border-color 0.2s ease;
+}
+
+.bidang-jump a:hover {
+  background: var(--osis-yellow);
+  border-color: var(--osis-yellow);
+  color: var(--osis-navy);
+}
+
+/* --- Kartu bidang (bidang.html) --- */
+.bidang-card {
+  background: #ffffff;
+  border-radius: var(--osis-radius);
+  padding: var(--osis-s4);
+  box-shadow: 0 12px 30px rgba(16, 42, 92, 0.08);
+  border-top: 4px solid var(--osis-blue-deep);
+}
+
+.bidang-card:nth-child(even) {
+  border-top-color: var(--osis-yellow);
+}
+
+.bidang-card .section-kicker {
+  margin-bottom: 10px;
+}
+
+.bidang-card h2 {
+  font-size: clamp(20px, 3vw, 26px);
+  color: var(--osis-navy);
+  margin-bottom: 10px;
+}
+
+.bidang-card > p {
+  color: var(--osis-ink-muted);
+  line-height: 1.7;
+  margin-bottom: var(--osis-s2);
+}
+
+.bidang-tugas,
+.bidang-proker {
+  margin-top: var(--osis-s2);
+}
+
+.bidang-tugas h3,
+.bidang-proker h3 {
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: var(--osis-blue);
+  margin-bottom: var(--osis-s1);
+}
+
+.bidang-tugas ul,
+.bidang-proker ul {
+  margin: 0;
+  padding-left: 20px;
+}
+
+.bidang-tugas li,
+.bidang-proker li {
+  color: var(--osis-ink-muted);
+  font-size: 15px;
+  line-height: 1.7;
+  margin-bottom: 4px;
+}
+
+.bidang-stack {
+  display: grid;
+  gap: var(--osis-s3);
+}
+
+/* --- T9: org chart — garis hierarki di struktur.html (markup existing) --- */
+.page-struktur .section-head {
+  position: relative;
+}
+
+/* drop line dari judul seksi ke grid kartu */
+.page-struktur .section-head::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: -34px;
+  width: 2px;
+  height: 26px;
+  background: rgba(26, 68, 145, 0.35);
+  transform: translateX(-50%);
+}
+
+/* connector horizontal di antara pasangan kartu (hanya di gap, kartu menutupi sisanya) */
+.page-struktur .pengurus-grid.dua {
+  position: relative;
+}
+
+.page-struktur .pengurus-grid.dua::before {
+  content: "";
+  position: absolute;
+  top: 48px;
+  left: 30%;
+  right: 30%;
+  border-top: 2px dashed rgba(26, 68, 145, 0.4);
+  z-index: 0;
+}
+
+.page-struktur .pengurus-grid.dua .pengurus-card {
+  position: relative;
+  z-index: 1;
+}
+
+/* rail di atas grid seksi (6 kartu) */
+.page-struktur .pengurus-grid:not(.dua) {
+  position: relative;
+  padding-top: 22px;
+}
+
+.page-struktur .pengurus-grid:not(.dua)::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 8%;
+  right: 8%;
+  border-top: 2px dashed rgba(26, 68, 145, 0.4);
+}
+
+/* --- T9: badge footer disuntik osis-extra.js ke .footer-bottom --- */
+.footer-badge {
+  display: inline-block;
+  font-size: 12px;
+  letter-spacing: 0.5px;
+  color: rgba(255, 255, 255, 0.65);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 999px;
+  padding: 4px 14px;
+  margin-bottom: 10px;
+}
+
+/* --- Catatan halaman baru: penekanan halus pada page-hero --- */
+.page-hero .breadcrumb {
+  margin-bottom: 14px;
+}
