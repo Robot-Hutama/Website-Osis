@@ -181,8 +181,8 @@ img {
 }
 
 .brand img {
-  width: 44px;
-  height: 44px;
+  width: 70px;
+  height: 70px;
 }
 
 .brand-text {
@@ -192,14 +192,14 @@ img {
 }
 
 .brand-title {
-  font-size: 19px;
+  font-size: 22px;
   font-weight: 700;
   color: #ffffff;
   transition: color 0.3s ease;
 }
 
 .brand-sub {
-  font-size: 12px;
+  font-size: 18px;
   color: rgba(255, 255, 255, 0.8);
   transition: color 0.3s ease;
 }
