@@ -56,14 +56,15 @@
           <div class="form-status" id="formStatus"></div>
           <form id="aspirasiForm">
             <div class="form-group">
-              <label for="kategori">Kategori Aspirasi</label>
-              <select id="kategori" name="kategori">
-                <option value="Akademik">Akademik</option>
-                <option value="Fasilitas & Sarana">Fasilitas &amp; Sarana</option>
-                <option value="Kegiatan Sekolah">Kegiatan Sekolah</option>
-                <option value="Kedisiplinan">Kedisiplinan</option>
-                <option value="Lainnya">Lainnya</option>
-              </select>
+              <label id="kategoriLabel">Kategori Aspirasi</label>
+              <div class="kategori-picker" role="group" aria-labelledby="kategoriLabel">
+                <button type="button" class="kategori-chip active" data-value="Akademik" aria-pressed="true">Akademik</button>
+                <button type="button" class="kategori-chip" data-value="Fasilitas & Sarana" aria-pressed="false">Fasilitas &amp; Sarana</button>
+                <button type="button" class="kategori-chip" data-value="Kegiatan Sekolah" aria-pressed="false">Kegiatan Sekolah</button>
+                <button type="button" class="kategori-chip" data-value="Kedisiplinan" aria-pressed="false">Kedisiplinan</button>
+                <button type="button" class="kategori-chip" data-value="Lainnya" aria-pressed="false">Lainnya</button>
+              </div>
+              <input type="hidden" id="kategori" name="kategori" value="Akademik">
             </div>
             <div class="form-group">
               <label for="pesan">Tuliskan Aspirasimu</label>
@@ -76,17 +77,17 @@
 
         <div class="info-stack">
           <div class="info-card reveal">
-            <div class="tujuan-icon">&#128274;</div>
+            <div class="tujuan-icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></div>
             <h3>100% Anonim</h3>
             <p>Tidak ada nama, kelas, atau identitas yang dikirim. Kamu bebas menyampaikan pendapat.</p>
           </div>
           <div class="info-card reveal">
-            <div class="tujuan-icon">&#128172;</div>
+            <div class="tujuan-icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg></div>
             <h3>Langsung ke Admin</h3>
             <p>Aspirasi dikirim langsung ke Telegram admin OSIS dan dibalas melalui pengumuman sekolah.</p>
           </div>
           <div class="info-card reveal">
-            <div class="tujuan-icon">&#9989;</div>
+            <div class="tujuan-icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg></div>
             <h3>Ditindaklanjuti</h3>
             <p>Setiap aspirasi akan dibahas dalam rapat rutin pengurus dan ditindaklanjuti secepatnya.</p>
           </div>
@@ -102,22 +103,22 @@
         </div>
         <div class="tujuan-grid">
           <div class="tujuan-card reveal">
-            <div class="tujuan-icon">1&#65039;&#8203;&#8203;</div>
+            <div class="tujuan-icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg></div>
             <h3>Tulis</h3>
             <p>Isi form di atas dengan aspirasi atau idemu tanpa identitas.</p>
           </div>
           <div class="tujuan-card reveal">
-            <div class="tujuan-icon">2&#65039;&#8203;&#8203;</div>
+            <div class="tujuan-icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="22 12 16 12 14 15 10 15 8 12 2 12"/><path d="M5.45 5.11 2 12v6a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-6l-3.45-6.89A2 2 0 0 0 16.76 4H7.24a2 2 0 0 0-1.79 1.11z"/></svg></div>
             <h3>Diterima</h3>
             <p>Admin OSIS menerima aspirasimu melalui pesan Telegram.</p>
           </div>
           <div class="tujuan-card reveal">
-            <div class="tujuan-icon">3&#65039;&#8203;&#8203;</div>
+            <div class="tujuan-icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 9a2 2 0 0 1-2 2H6l-4 4V4c0-1.1.9-2 2-2h8a2 2 0 0 1 2 2z"/><path d="M18 9h2a2 2 0 0 1 2 2v11l-4-4h-6a2 2 0 0 1-2-2v-1"/></svg></div>
             <h3>Dibahas</h3>
             <p>Aspirasi dibahas dalam rapat rutin pengurus OSIS.</p>
           </div>
           <div class="tujuan-card reveal">
-            <div class="tujuan-icon">4&#65039;&#8203;&#8203;</div>
+            <div class="tujuan-icon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg></div>
             <h3>Ditindaklanjuti</h3>
             <p>Hasil tindak lanjut diumumkan lewat mading dan website.</p>
           </div>
