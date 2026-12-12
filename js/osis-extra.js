@@ -37,4 +37,47 @@
   } catch (e) {
     /* tanpa footer: tidak ada yang perlu dilakukan */
   }
+
+  // 3. Chip kategori aspirasi — sinkron dengan input #kategori
+  //    (main.js tetap membaca .value pada field tersebut untuk payload Telegram).
+  try {
+    var picker = document.querySelector('.kategori-picker');
+    var kategoriInput = document.getElementById('kategori');
+    if (picker && kategoriInput) {
+      var chips = picker.querySelectorAll('.kategori-chip');
+
+      function pilihChip(chip) {
+        for (var i = 0; i < chips.length; i++) {
+          var aktif = chips[i] === chip;
+          chips[i].classList.toggle('active', aktif);
+          chips[i].setAttribute('aria-pressed', aktif ? 'true' : 'false');
+        }
+        kategoriInput.value = chip.getAttribute('data-value');
+      }
+
+      for (var c = 0; c < chips.length; c++) {
+        chips[c].addEventListener('click', function (e) {
+          pilihChip(e.currentTarget);
+        });
+      }
+
+      // Setelah main.js memanggil aspirasiForm.reset(), samakan chip dengan
+      // value default input tersembunyi (biasanya "Akademik").
+      var formAspirasi = document.getElementById('aspirasiForm');
+      if (formAspirasi) {
+        formAspirasi.addEventListener('reset', function () {
+          setTimeout(function () {
+            var val = kategoriInput.value;
+            for (var j = 0; j < chips.length; j++) {
+              var cocok = chips[j].getAttribute('data-value') === val;
+              chips[j].classList.toggle('active', cocok);
+              chips[j].setAttribute('aria-pressed', cocok ? 'true' : 'false');
+            }
+          }, 0);
+        });
+      }
+    }
+  } catch (e) {
+    /* tanpa picker kategori: tidak ada yang perlu dilakukan */
+  }
 })();
