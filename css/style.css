@@ -1621,4 +1621,29 @@ html {
     font-size: 13px;
   }
 }
+.ph img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
 
+.ph-label {
+  position: relative;
+  z-index: 1;
+}
+
+.galeri-preview-grid .ph .ph-label {
+  position: absolute;
+  left: 12px;
+  bottom: 12px;
+  background: rgba(14, 42, 92, 0.8);
+  color: #ffffff;
+}
+
+.lightbox-img img {
+  object-fit: contain;
+  background: #081228;
+}

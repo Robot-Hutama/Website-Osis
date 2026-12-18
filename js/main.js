@@ -87,8 +87,16 @@ if (lightbox && lightboxImg) {
   galleryItems.forEach(function (item) {
     item.addEventListener('click', function () {
       const thumb = item.querySelector('.gallery-thumb');
+      const thumbImg = thumb ? thumb.querySelector('img') : null;
       const judul = item.getAttribute('data-caption') || '';
       lightboxImg.className = 'lightbox-img ' + thumb.className.replace('gallery-thumb', '');
+      if (thumbImg) {
+        lightboxImg.innerHTML = '';
+        const img = document.createElement('img');
+        img.src = thumbImg.getAttribute('src');
+        img.alt = thumbImg.getAttribute('alt') || judul;
+        lightboxImg.appendChild(img);
+      }
       lightboxCaption.textContent = judul;
       lightbox.classList.add('open');
       document.body.style.overflow = 'hidden';
