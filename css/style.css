@@ -1253,14 +1253,6 @@ img {
   }
 }
 
-/* ============================================================
-   LAPISAN DESAIN TAMBAHAN (dulu css/osis-extra.css)
-   Dulu dimuat sebagai file kedua setelah style.css; sekarang
-   digabung ke akhir file ini agar hanya ada SATU file CSS.
-   Semua aturan di bawah WAJIB tetap di bagian akhir file supaya
-   urutan cascade (dan override) sama seperti sebelumnya.
-   Token: --osis-navy / --osis-blue / --osis-yellow dst.
-   ============================================================ */
 
 :root {
   /* Token — sumber warna: assets/logo/logo-osis.svg */
@@ -1280,7 +1272,6 @@ img {
   --osis-radius: 18px;
 }
 
-/* --- Nav: 8 link tetap muat di desktop (T5) --- */
 @media (min-width: 761px) {
   .nav-menu {
     gap: 2px;
@@ -1291,7 +1282,6 @@ img {
   }
 }
 
-/* --- Halaman baru: jarak anchor di bawah navbar tetap (74px) --- */
 html {
   scroll-behavior: smooth;
 }
@@ -1306,7 +1296,6 @@ html {
   }
 }
 
-/* --- Kartu program kerja (inti-osis.html) --- */
 .proker-list {
   display: grid;
   gap: var(--osis-s2);
@@ -1322,7 +1311,6 @@ html {
   align-items: start;
   background: #ffffff;
   border: 1px solid #e6ecf8;
-  border-left: 4px solid var(--osis-yellow);
   border-radius: 14px;
   padding: var(--osis-s2) var(--osis-s3);
 }
@@ -1334,8 +1322,8 @@ html {
   width: 44px;
   height: 44px;
   border-radius: 12px;
-  background: var(--osis-navy);
-  color: var(--osis-yellow);
+  background: #ffd21f;
+  color: #0e2a5c;
   font-weight: 700;
   font-size: 16px;
 }
@@ -1353,7 +1341,6 @@ html {
   margin: 0;
 }
 
-/* --- Baris anchor cepat (bidang.html) --- */
 .bidang-jump {
   display: flex;
   flex-wrap: wrap;
@@ -1454,59 +1441,20 @@ html {
   }
 }
 
-/* --- T9: org chart — garis hierarki di struktur.html (markup existing) --- */
 .page-struktur .section-head {
   position: relative;
 }
 
-/* drop line dari judul seksi ke grid kartu */
-.page-struktur .section-head::after {
-  content: "";
-  position: absolute;
-  left: 50%;
-  bottom: -34px;
-  width: 2px;
-  height: 26px;
-  background: rgba(26, 68, 145, 0.35);
-  transform: translateX(-50%);
-}
-
-/* connector horizontal di antara pasangan kartu (hanya di gap, kartu menutupi sisanya) */
 .page-struktur .pengurus-grid.dua {
   position: relative;
 }
 
-.page-struktur .pengurus-grid.dua::before {
-  content: "";
-  position: absolute;
-  top: 48px;
-  left: 30%;
-  right: 30%;
-  border-top: 2px dashed rgba(26, 68, 145, 0.4);
-  z-index: 0;
-}
 
 .page-struktur .pengurus-grid.dua .pengurus-card {
   position: relative;
   z-index: 1;
 }
 
-/* rail di atas grid seksi (6 kartu) */
-.page-struktur .pengurus-grid:not(.dua) {
-  position: relative;
-  padding-top: 22px;
-}
-
-.page-struktur .pengurus-grid:not(.dua)::before {
-  content: "";
-  position: absolute;
-  top: 0;
-  left: 8%;
-  right: 8%;
-  border-top: 2px dashed rgba(26, 68, 145, 0.4);
-}
-
-/* --- T9: badge footer disuntik osis-extra.js ke .footer-bottom --- */
 .footer-badge {
   display: inline-block;
   font-size: 12px;
