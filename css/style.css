@@ -36,7 +36,7 @@ img {
 
 .section {
   padding: 76px 0;
-}-osis.png
+}
 
 .section-kicker {
   display: inline-block;
@@ -699,19 +699,11 @@ img {
   margin: 0 auto 16px;
   font-size: 28px;
   font-weight: 700;
-  color: #ffffff;
+  color: transparent;
+  background: url("../assets/logo/dummy.jpg") center top / cover no-repeat;
   border: 4px solid #ffffff;
   box-shadow: 0 10px 24px rgba(16, 42, 92, 0.18);
 }
-
-.av-1 { background: linear-gradient(135deg, #2456c4, #0e2a5c); }
-.av-2 { background: linear-gradient(135deg, #ffd21f, #e6a700); color: #1c2b46; }
-.av-3 { background: linear-gradient(135deg, #2f6bdd, #1a4491); }
-.av-4 { background: linear-gradient(135deg, #0e2a5c, #2f6bdd); }
-.av-5 { background: linear-gradient(135deg, #1a4491, #ffd21f); }
-.av-6 { background: linear-gradient(135deg, #2456c4, #2f6bdd); }
-.av-7 { background: linear-gradient(135deg, #e6a700, #1a4491); }
-.av-8 { background: linear-gradient(135deg, #ffd21f, #2456c4); }
 
 .pengurus-card h3 {
   font-size: 17px;
