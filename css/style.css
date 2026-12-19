@@ -36,7 +36,7 @@ img {
 
 .section {
   padding: 76px 0;
-}
+}-osis.png
 
 .section-kicker {
   display: inline-block;
@@ -183,6 +183,7 @@ img {
 .brand img {
   width: 70px;
   height: 70px;
+  object-fit: contain;
 }
 
 .brand-text {
@@ -1112,14 +1113,6 @@ img {
   color: #ffd21f;
 }
 
-.footer-bottom {
-  border-top: 1px solid rgba(255, 255, 255, 0.12);
-  padding: 20px 0;
-  text-align: center;
-  font-size: 13px;
-  color: rgba(255, 255, 255, 0.55);
-}
-
 .reveal {
   opacity: 0;
   transform: translateY(26px);
@@ -1455,23 +1448,10 @@ html {
   z-index: 1;
 }
 
-.footer-badge {
-  display: inline-block;
-  font-size: 12px;
-  letter-spacing: 0.5px;
-  color: rgba(255, 255, 255, 0.65);
-  border: 1px solid rgba(255, 255, 255, 0.25);
-  border-radius: 999px;
-  padding: 4px 14px;
-  margin-bottom: 10px;
-}
-
-/* --- Catatan halaman baru: penekanan halus pada page-hero --- */
 .page-hero .breadcrumb {
   margin-bottom: 14px;
 }
 
-/* --- Agenda: kartu & kotak tanggal lebih rapi (khususnya Kegiatan Rutin) --- */
 .agenda-card {
   align-items: stretch;
 }
@@ -1512,14 +1492,12 @@ html {
   padding-top: 12px;
 }
 
-/* --- Aspirasi: icon SVG menggantikan emoji --- */
 .tujuan-icon svg {
   width: 26px;
   height: 26px;
   display: block;
 }
 
-/* --- Aspirasi: chip kategori (menggantikan select bawaan browser) --- */
 .kategori-picker {
   display: flex;
   flex-wrap: wrap;
